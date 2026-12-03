@@ -1,0 +1,152 @@
+{
+  "cadeaux": [
+    {
+      "nom": "Stérilisateur UV pour brosses à dents",
+      "description": "Mural, qui se fixe sans percer, pour plusieurs brosses à dents. Rechargeable, petit et sobre.",
+      "prix": "≈ 25 à 40 €",
+      "lien": "",
+      "recherche": "stérilisateur UV brosse à dents mural sans perçage plusieurs brosses",
+      "photos": [],
+      "illustration": "sterilisateur",
+      "budget": "petit",
+      "genre": "objet",
+      "ambiance": "pratique",
+      "aPlusieurs": false
+    },
+    {
+      "nom": "Grosse écharpe noire XXL",
+      "description": "Très grande, épaisse et douce. Surtout une matière qui ne gratte pas.",
+      "prix": "≈ 30 à 60 €",
+      "lien": "",
+      "inspiration": "grosse écharpe noire oversize épaisse",
+      "photos": [],
+      "illustration": "echarpe",
+      "budget": "moyen",
+      "genre": "objet",
+      "ambiance": "cocooning",
+      "aPlusieurs": false
+    },
+    {
+      "nom": "Une séance de kinésiologie",
+      "description": "Un bon cadeau pour une séance près de chez moi, à Bondy ou pas loin.",
+      "prix": "≈ 60 à 80 €",
+      "lien": "",
+      "recherche": "bon cadeau séance kinésiologie Bondy",
+      "photos": [],
+      "illustration": "kinesiologie",
+      "budget": "moyen",
+      "genre": "moment",
+      "ambiance": "bien-etre",
+      "aPlusieurs": false
+    },
+    {
+      "nom": "Un shooting photo portrait",
+      "description": "Une séance de portraits avec un ou une photographe, du côté de Bondy. Idéal en cadeau à plusieurs.",
+      "prix": "≈ 100 à 250 €",
+      "lien": "",
+      "recherche": "bon cadeau shooting photo portrait Bondy",
+      "photos": [],
+      "illustration": "photo",
+      "budget": "grand",
+      "genre": "moment",
+      "ambiance": "elegant",
+      "aPlusieurs": true
+    },
+    {
+      "nom": "Des bijoux dorés",
+      "description": "Qui ne noircissent pas : or, plaqué or ou acier inoxydable. Dans l'esprit de mes photos : formes douces et sculpturales, fleurs, bagues à empiler.",
+      "prix": "≈ 20 à 80 €",
+      "lien": "",
+      "inspiration": "bijoux dorés acier inoxydable bagues sculpturales",
+      "photos": ["photos/bijoux-1.webp", "photos/bijoux-2.webp", "photos/bijoux-3.webp", "photos/bijoux-4.webp"],
+      "illustration": "bijoux",
+      "budget": "moyen",
+      "genre": "objet",
+      "ambiance": "elegant",
+      "aPlusieurs": false
+    },
+    {
+      "nom": "Sac à dos de travail",
+      "description": "Élégant et surtout pratique : pochette ordinateur, plusieurs poches, confortable à porter.",
+      "prix": "≈ 60 à 150 €",
+      "lien": "",
+      "inspiration": "sac à dos femme élégant ordinateur",
+      "photos": [],
+      "illustration": "sac",
+      "budget": "grand",
+      "genre": "objet",
+      "ambiance": "pratique",
+      "aPlusieurs": true
+    },
+    {
+      "nom": "Robe de chambre cosy",
+      "description": "Féminine, douce et bien chaude, pour les soirées cocooning.",
+      "prix": "≈ 35 à 70 €",
+      "lien": "",
+      "inspiration": "robe de chambre femme cosy",
+      "photos": [],
+      "illustration": "peignoir",
+      "budget": "moyen",
+      "genre": "objet",
+      "ambiance": "cocooning",
+      "aPlusieurs": false
+    },
+    {
+      "nom": "Coque de téléphone",
+      "description": "Stylée, féminine et pratique. Mon téléphone : iPhone 17.",
+      "prix": "≈ 20 à 45 €",
+      "lien": "",
+      "inspiration": "coque iphone aesthetic élégante",
+      "photos": [],
+      "illustration": "coque",
+      "budget": "petit",
+      "genre": "objet",
+      "ambiance": "elegant",
+      "aPlusieurs": false
+    },
+    {
+      "nom": "Bocaux en verre",
+      "description": "Ce modèle précis : 8 bocaux de 180 ml avec couvercle et petite cuillère.",
+      "prix": "≈ 34 €",
+      "lien": "https://www.amazon.fr/dp/B0D22Q5J3S",
+      "photos": [],
+      "illustration": "bocaux",
+      "budget": "petit",
+      "genre": "objet",
+      "ambiance": "pratique",
+      "aPlusieurs": false
+    },
+    {
+      "nom": "Sudoku coloriage «\u00a0CosyDoku Couleurs\u00a0»",
+      "description": "Sudoku en couleurs, sans chiffres : 80 grilles à colorier, avec une petite enquête à résoudre.",
+      "prix": "≈ 17 €",
+      "lien": "https://www.amazon.fr/dp/B0HDPTVZ2B",
+      "photos": [],
+      "illustration": "sudoku",
+      "budget": "petit",
+      "genre": "objet",
+      "ambiance": "cocooning",
+      "aPlusieurs": false
+    },
+    {
+      "nom": "Petite doudoune compacte noire",
+      "description": "Doudoune PUFFERTECH d'Uniqlo, noire, taille S femme. Légère, chaude et pliable dans sa pochette.",
+      "prix": "59,90 €",
+      "lien": "https://www.uniqlo.com/fr/fr/products/E487404-000/00?colorDisplayCode=09&sizeDisplayCode=003",
+      "photos": [],
+      "illustration": "doudoune",
+      "budget": "moyen",
+      "genre": "objet",
+      "ambiance": "pratique",
+      "aPlusieurs": false
+    }
+  ],
+  "idees": [
+    { "nom": "Des chaussettes en cachemire", "description": "Douces, chaudes, et qui ne grattent pas.", "prix": "≈ 20 à 35 €", "recherche": "chaussettes cachemire femme", "illustration": "chaussettes", "ambiance": "cocooning" },
+    { "nom": "Un plaid tout doux", "description": "En grosse maille ou en fausse fourrure, pour le canapé.", "prix": "≈ 30 à 60 €", "recherche": "plaid grosse maille doux", "illustration": "plaid", "ambiance": "cocooning" },
+    { "nom": "Un coffret de thés et infusions", "description": "Une sélection de thés bio pour les après-midis d'hiver.", "prix": "≈ 20 à 35 €", "recherche": "coffret thé infusion bio cadeau", "illustration": "the", "ambiance": "cocooning" },
+    { "nom": "Un diffuseur d'huiles essentielles", "description": "Élégant, en céramique ou en bois, pour une ambiance apaisante.", "prix": "≈ 30 à 50 €", "recherche": "diffuseur huiles essentielles céramique", "illustration": "diffuseur", "ambiance": "bien-etre" },
+    { "nom": "Une gourde isotherme élégante", "description": "Pratique au travail, garde chaud ou froid toute la journée.", "prix": "≈ 25 à 40 €", "recherche": "gourde isotherme inox élégante", "illustration": "gourde", "ambiance": "pratique" },
+    { "nom": "Une trousse de toilette élégante", "description": "Bien organisée, avec plusieurs compartiments, jolie à laisser dans la salle de bain.", "prix": "≈ 25 à 50 €", "recherche": "trousse de toilette femme élégante", "illustration": "trousse", "ambiance": "elegant" }
+  ]
+}

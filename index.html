@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6c6bf">
+<title>La liste d'Emoni</title>
+<meta name="description" content="Ma liste de Noël 2026, avec un petit jeu pour t'aider à choisir.">
+<meta property="og:title" content="La liste de Noël d'Emoni">
+<meta property="og:description" content="Entre au chaud et découvre ma liste de Noël 2026.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2 26 18H20L28 28H4L12 18H6Z' fill='%231d5a40'/%3E%3Ccircle cx='16' cy='4' r='3' fill='%23e2b05e'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="intro">
+  <div id="zoom" class="pre">
+  <svg class="scene" viewBox="0 0 390 760" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <radialGradient id="sunG"><stop offset="0" stop-color="#fff6e4"/><stop offset=".35" stop-color="#ffe2c2" stop-opacity=".9"/><stop offset="1" stop-color="#ffd8c4" stop-opacity="0"/></radialGradient>
+      <linearGradient id="m1" x1="0" x2="1"><stop offset="0" stop-color="#eef3f8"/><stop offset=".55" stop-color="#e3ccd6"/><stop offset="1" stop-color="#c9b4c8"/></linearGradient>
+      <linearGradient id="m2" x1="0" x2="1"><stop offset="0" stop-color="#f6f8fb"/><stop offset=".5" stop-color="#d7e1ec"/><stop offset="1" stop-color="#b7c8da"/></linearGradient>
+      <linearGradient id="fr" x1="0" x2="1"><stop offset="0" stop-color="#3f8580"/><stop offset=".5" stop-color="#2c6a68"/><stop offset="1" stop-color="#1d4f50"/></linearGradient>
+      <linearGradient id="hill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e7eef5"/></linearGradient>
+      <radialGradient id="haloG"><stop offset="0" stop-color="#ffcf86" stop-opacity=".75"/><stop offset="1" stop-color="#ffcf86" stop-opacity="0"/></radialGradient>
+      <g id="t"><path d="M0-46 14-18H7L20 6H11L24 30H-24L-11 6H-20L-7-18H-14Z"/><rect x="-3" y="30" width="6" height="7" fill="#6c4a3f"/></g>
+    </defs>
+    <g class="sun"><circle cx="270" cy="350" r="150" fill="url(#sunG)"/><circle cx="270" cy="350" r="34" fill="#fff4e2"/></g>
+    <g class="lay l1"><path d="M-20 520 60 400 100 440 170 330 230 420 280 370 410 500V760H-20Z" fill="url(#m1)"/><path d="M170 330 150 362 166 356 176 372 190 352Z M60 400 48 420 62 414 72 426Z" fill="#fff"/></g>
+    <g class="lay l2"><path d="M-20 560 40 490 110 540 200 450 290 530 340 490 410 540V760H-20Z" fill="url(#m2)"/><path d="M200 450 182 474 198 468 210 482 222 470Z" fill="#fff"/></g>
+    <g class="lay l3" fill="url(#fr)" id="forest"></g>
+    <g class="lay l4">
+      <path d="M-20 640Q100 590 200 610T410 600V760H-20Z" fill="url(#hill)"/>
+      <g transform="translate(157 556)">
+        <ellipse cx="38" cy="66" rx="70" ry="10" fill="#dfe8f0"/>
+        <path d="M0 30H76V66H0Z" fill="#a8604a"/><path d="M38 30H76V66H38Z" fill="#8e4f3d"/>
+        <path d="M-10 32 38 -6 86 32Z" fill="#7a3b33"/><path d="M-12 33 38-8 88 33 82 36 38 0-6 36Z" fill="#fff"/>
+        <rect x="56" y="-2" width="9" height="20" fill="#7a3b33"/><rect x="54" y="-5" width="13" height="5" fill="#fff"/>
+        <circle class="halo" cx="38" cy="46" r="40" fill="url(#haloG)"/>
+        <rect class="win" id="door" x="27" y="38" width="22" height="18" rx="2"/>
+        <path d="M38 38v18M27 47h22" stroke="#8e4f3d" stroke-width="1.5"/>
+      </g>
+      <g transform="translate(70 640) scale(1.25)" fill="url(#fr)"><use href="#t"/></g>
+      <g transform="translate(118 652) scale(.9)" fill="url(#fr)"><use href="#t"/></g>
+      <g transform="translate(330 636) scale(1.1)" fill="url(#fr)"><use href="#t"/></g>
+      <path d="M-20 700Q120 670 230 690T410 680V760H-20Z" fill="#fff"/>
+      <g fill="#c9413a"><circle cx="58" cy="668" r="3"/><circle cx="66" cy="676" r="3"/><circle cx="74" cy="662" r="3"/></g>
+    </g>
+  </svg>
+  </div>
+  <div class="glowout"></div>
+  <canvas id="snowI" aria-hidden="true"></canvas>
+  <div class="title gut"><small>Noël 2026</small><p class="t1" id="h1">La liste d'Emoni</p></div>
+  <div class="cta"><button class="go" id="go" type="button">Entrer au chaud</button><p>avec un peu de musique</p></div>
+  <button class="skip" id="skip" type="button">Passer</button>
+</div>
+<audio id="music" src="music/douce-nuit.m4a" loop preload="auto" playsinline></audio>
+<button class="mute" id="mute" type="button" aria-label="Couper la musique" aria-pressed="false">
+  <svg class="on" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>
+  <svg class="off" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M17 9l5 6M22 9l-5 6"/></svg>
+</button>
+
+<section class="hero">
+  <div class="gut"><p>Bienvenue au chaud</p><h1>La liste d'Emoni</h1></div>
+  <div class="stage">
+  <svg class="arch" viewBox="0 0 390 470" role="img" aria-label="Arche dorée avec un grand sapin décoré et des paquets">
+    <defs>
+      <radialGradient id="glow" cx="50%" cy="45%" r="65%"><stop offset="0" stop-color="#fff1cf"/><stop offset=".55" stop-color="#f2c97f"/><stop offset="1" stop-color="#c98a3e"/></radialGradient>
+      <linearGradient id="fir" x1="0" x2="1"><stop offset="0" stop-color="#2f7d57"/><stop offset=".5" stop-color="#1d5a40"/><stop offset="1" stop-color="#0f3625"/></linearGradient>
+      <linearGradient id="gold" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#f7e0a6"/><stop offset="1" stop-color="#b9843a"/></linearGradient>
+      <linearGradient id="floor" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#b0263f"/><stop offset="1" stop-color="#7d1528"/></linearGradient>
+      <clipPath id="win"><path d="M48 470V185A147 147 0 0 1 342 185V470Z"/></clipPath>
+    </defs>
+    <path d="M48 470V185A147 147 0 0 1 342 185V470Z" fill="url(#glow)"/>
+    <g clip-path="url(#win)">
+      <ellipse cx="195" cy="452" rx="170" ry="30" fill="url(#floor)"/>
+      <path d="M195 128 150 205Q195 216 240 205Z" fill="url(#fir)"/>
+      <path d="M195 170 133 270Q195 286 257 270Z" fill="url(#fir)"/>
+      <path d="M195 225 116 345Q195 363 274 345Z" fill="url(#fir)"/>
+      <path d="M195 288 98 425Q195 446 292 425Z" fill="url(#fir)"/>
+      <g fill="none" stroke="#9fd4b4" stroke-width="1.2" opacity=".6"><path d="M195 128 150 205M195 170 133 270M195 225 116 345M195 288 98 425"/></g>
+      <g fill="none" stroke="url(#gold)" stroke-width="2.4" stroke-linecap="round"><path d="M160 196Q195 214 236 192"/><path d="M146 258Q200 282 252 250"/><path d="M128 330Q200 360 268 322"/><path d="M110 410Q195 444 286 400"/></g>
+      <circle cx="172" cy="232" r="8" fill="#b0263f"/><circle cx="226" cy="300" r="9" fill="url(#gold)"/><circle cx="150" cy="300" r="8" fill="#f6c6bf"/>
+      <circle cx="244" cy="370" r="10" fill="#b0263f"/><circle cx="160" cy="380" r="9" fill="url(#gold)"/><circle cx="205" cy="190" r="7" fill="url(#gold)"/><circle cx="210" cy="395" r="8" fill="#d9e7f2"/>
+      <g fill="#fff" opacity=".7"><circle cx="169" cy="229" r="2"/><circle cx="223" cy="297" r="2.2"/><circle cx="147" cy="297" r="2"/><circle cx="241" cy="366" r="2.4"/><circle cx="157" cy="377" r="2.2"/><circle cx="203" cy="188" r="1.6"/><circle cx="207" cy="392" r="2"/></g>
+      <g fill="#ffe7a8" id="lights"></g>
+      <path d="M195 104l6.5 13.2 14.5 2.1-10.5 10.2 2.5 14.5L195 137.2 182 144l2.5-14.5L174 119.3l14.5-2.1Z" fill="url(#gold)"/>
+      <rect x="66" y="396" width="58" height="46" rx="3" fill="#fdfbf8"/><rect x="66" y="396" width="58" height="10" fill="#efe3d0"/><rect x="91" y="396" width="8" height="46" fill="#b0263f"/>
+      <path d="M95 396c-10-14-24-8-14 0M95 396c10-14 24-8 14 0" fill="none" stroke="#b0263f" stroke-width="3"/>
+      <rect x="262" y="386" width="66" height="56" rx="3" fill="#f6c6bf"/><rect x="262" y="386" width="66" height="11" fill="#eab0a8"/><rect x="291" y="386" width="8" height="56" fill="url(#gold)"/>
+      <path d="M295 386c-12-15-26-8-15 0M295 386c12-15 26-8 15 0" fill="none" stroke="#cf9f4f" stroke-width="3"/>
+      <rect x="236" y="414" width="34" height="30" rx="2" fill="#1d5a40"/><rect x="250" y="414" width="6" height="30" fill="#f3d79a"/>
+    </g>
+    <path d="M48 470V185A147 147 0 0 1 342 185V470" fill="none" stroke="url(#gold)" stroke-width="7"/>
+    <path d="M60 470V187A135 135 0 0 1 330 187V470" fill="none" stroke="#f3d79a" stroke-width="1" opacity=".7"/>
+  </svg>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  </div>
+</section>
+
+<nav class="gut menu" aria-label="Rubriques">
+  <a class="pill" href="#liste"><span>Ma liste de cadeaux</span><b id="nb">·</b></a>
+  <a class="pill" href="#lutine"><span>Le jeu de la lutine</span><b>✦</b></a>
+  <a class="pill" href="#idees"><span>Idées en plus, à déballer</span><b id="nbi">·</b></a>
+</nav>
+
+<section class="band gut" id="liste">
+  <h2>Ma liste</h2>
+  <p class="lead">Touche une boule pour voir le détail du cadeau.</p>
+  <div class="boules" id="boules"><p class="wait">Chargement de la liste…</p></div>
+</section>
+
+<section class="band gut game" id="lutine">
+  <h2>Le jeu de la lutine</h2>
+  <p class="lead">Lili t'aide à choisir en 4 petites questions.</p>
+  <div class="gbox">
+    <div class="gpic"><svg class="lutine" viewBox="0 0 200 250" role="img" aria-label="Lili, la lutine">
+  <defs>
+    <linearGradient id="lHat" x1="0" x2="1"><stop offset="0" stop-color="#d0354f"/><stop offset=".6" stop-color="#b0263f"/><stop offset="1" stop-color="#7d1528"/></linearGradient>
+    <linearGradient id="lDress" x1="0" x2="1"><stop offset="0" stop-color="#3a8c63"/><stop offset=".55" stop-color="#2f7d57"/><stop offset="1" stop-color="#1d5a40"/></linearGradient>
+    <radialGradient id="lFace" cx=".42" cy=".38" r=".7"><stop offset="0" stop-color="#e3a77f"/><stop offset=".75" stop-color="#cf8d65"/><stop offset="1" stop-color="#b9764f"/></radialGradient>
+    <radialGradient id="lPom" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff7e2"/><stop offset=".6" stop-color="#f3d79a"/><stop offset="1" stop-color="#cf9f4f"/></radialGradient>
+  </defs>
+  <ellipse cx="100" cy="242" rx="52" ry="6" fill="#3a1220" opacity=".14"/>
+  <g class="l-body">
+    <!-- jambes et bottines -->
+    <path d="M82 206v22M118 206v22" stroke="#2f262c" stroke-width="10" stroke-linecap="round"/>
+    <path d="M70 232q0-10 14-8 6 1 6 8z" fill="#7d1528"/><path d="M130 232q0-10-14-8-6 1-6 8z" fill="#7d1528"/>
+    <!-- robe -->
+    <path d="M100 132c-26 0-40 30-46 80 18 8 74 8 92 0-6-50-20-80-46-80z" fill="url(#lDress)"/>
+    <path d="M54 212c18 8 74 8 92 0l-2-10c-18 8-70 8-88 0z" fill="#fffaf2"/>
+    <g fill="#f3d79a"><circle cx="100" cy="160" r="3.2"/><circle cx="100" cy="174" r="3.2"/><circle cx="100" cy="188" r="3.2"/></g>
+    <!-- bras gauche (posé) -->
+    <path d="M70 150q-16 18-12 40" stroke="url(#lDress)" stroke-width="13" stroke-linecap="round" fill="none"/>
+    <circle cx="59" cy="192" r="8" fill="#cf8d65"/>
+    <!-- bras droit (salue) -->
+    <g class="l-arm"><path d="M130 150q18-8 24-30" stroke="#2f7d57" stroke-width="13" stroke-linecap="round" fill="none"/><circle cx="155" cy="116" r="8.5" fill="#cf8d65"/><path d="M151 108l2-6M157 107l1-6M162 110l3-5" stroke="#cf8d65" stroke-width="3.4" stroke-linecap="round"/></g>
+    <!-- col de fourrure -->
+    <g fill="#fffaf2"><circle cx="76" cy="138" r="9"/><circle cx="88" cy="142" r="9"/><circle cx="100" cy="143" r="9"/><circle cx="112" cy="142" r="9"/><circle cx="124" cy="138" r="9"/></g>
+    <!-- tête -->
+    <g class="l-head">
+      <path d="M46 92c-14-4-22-12-24-20 12 0 22 4 30 12z" fill="#cf8d65"/><path d="M42 88c-8-3-12-8-14-12 7 1 12 4 16 8z" fill="#e39a90"/>
+      <path d="M154 92c14-4 22-12 24-20-12 0-22 4-30 12z" fill="#b9764f"/><path d="M158 88c8-3 12-8 14-12-7 1-12 4-16 8z" fill="#e39a90"/>
+      <path d="M60 78c-12 14-14 36-6 52 8 2 14-4 16-12-8-12-10-26-4-40z" fill="#2a1a17"/>
+      <path d="M140 78c12 14 14 36 6 52-8 2-14-4-16-12 8-12 10-26 4-40z" fill="#2a1a17"/>
+      <circle cx="54" cy="130" r="7" fill="#2a1a17"/><circle cx="146" cy="130" r="7" fill="#2a1a17"/>
+      <circle cx="58" cy="124" r="3" fill="#b0263f"/><circle cx="142" cy="124" r="3" fill="#b0263f"/>
+      <circle cx="100" cy="96" r="46" fill="url(#lFace)"/>
+      <path d="M58 82c4-26 22-38 42-38s38 12 42 38c-10-12-26-16-42-12-16-4-32 0-42 12z" fill="#2a1a17"/>
+      <path d="M70 66c8-8 18-10 26-8" stroke="#4a302a" stroke-width="3" stroke-linecap="round" fill="none"/>
+      <g class="l-eyes">
+        <ellipse cx="82" cy="98" rx="7.5" ry="9.5" fill="#1d1416"/><ellipse cx="118" cy="98" rx="7.5" ry="9.5" fill="#1d1416"/>
+        <circle cx="85" cy="94" r="3" fill="#fff"/><circle cx="121" cy="94" r="3" fill="#fff"/>
+        <circle cx="80" cy="102" r="1.4" fill="#fff"/><circle cx="116" cy="102" r="1.4" fill="#fff"/>
+        <path d="M73 90l-4-3M127 90l4-3" stroke="#1d1416" stroke-width="2" stroke-linecap="round"/>
+      </g>
+      <ellipse cx="70" cy="114" rx="9" ry="6" fill="#e8746e" opacity=".45"/><ellipse cx="130" cy="114" rx="9" ry="6" fill="#e8746e" opacity=".45"/>
+      <path d="M92 116q8 8 16 0q-8 3-16 0z" fill="#8c2a35"/><path d="M96 119q4 2 8 0" stroke="#e98b8b" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="100" cy="108" r="2" fill="#b9764f"/>
+      <!-- bonnet -->
+      <path d="M50 70c8-30 40-44 70-40 26 4 44 20 52 44-8 4-12 8-14 2-10-18-30-26-54-24-22 2-40 10-54 18z" fill="url(#lHat)"/>
+      <path d="M120 30c18-4 34 0 44 14 4 6 0 10-6 6-8-8-22-14-38-20z" fill="#b0263f"/>
+      <path d="M48 70c26-16 70-22 112 2l-2 12c-38-22-82-18-112 0z" fill="#fffaf2"/>
+      <path d="M52 76c26-14 66-18 104 0" stroke="#efe3d0" stroke-width="2" fill="none"/>
+      <circle class="l-pom" cx="163" cy="50" r="11" fill="url(#lPom)"/>
+      <path d="M64 58c10-10 26-18 40-20" stroke="#e8667b" stroke-width="3" stroke-linecap="round" fill="none" opacity=".7"/>
+    </g>
+  </g>
+  <g fill="#f3d79a" class="l-spark"><path d="M30 40c1 5 2 6 7 7-5 1-6 2-7 7-1-5-2-6-7-7 5-1 6-2 7-7z"/><path d="M178 150c.8 4 1.6 4.8 5.6 5.6-4 .8-4.8 1.6-5.6 5.6-.8-4-1.6-4.8-5.6-5.6 4-.8 4.8-1.6 5.6-5.6z"/></g>
+</svg></div>
+    <div class="gtalk">
+      <div class="bubble" id="bubble" aria-live="polite">Coucou&nbsp;! Moi c'est Lili. Tu cherches un cadeau pour Emoni&nbsp;? Je vais t'aider.</div>
+      <div class="dots" id="dots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div class="answers" id="answers"><button type="button" class="ans main" id="start">C'est parti</button></div>
+    </div>
+  </div>
+  <div class="results" id="results"></div>
+</section>
+
+<section class="band gut" id="idees">
+  <h2>Idées en plus</h2>
+  <p class="lead">Des idées qui pourraient aussi me plaire. Touche un paquet pour l'ouvrir.</p>
+  <div class="paquets" id="paquets"></div>
+</section>
+
+<footer class="gut">
+  <p>Merci d'être passé·e, et joyeux Noël&nbsp;!</p>
+  <p class="small">Emoni · Noël 2026</p>
+</footer>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sTitle" hidden>
+  <div class="scrim" data-close></div>
+  <div class="panel">
+    <button class="close" type="button" data-close aria-label="Fermer"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <div class="gal" id="sGal"></div>
+    <div class="sbody">
+      <h3 id="sTitle"></h3>
+      <p class="sprice" id="sPrice"></p>
+      <p id="sDesc"></p>
+      <div class="sbtns" id="sBtns"></div>
+    </div>
+  </div>
+</div>
+
+<script src="illus.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
