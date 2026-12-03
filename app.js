@@ -69,7 +69,7 @@ $('#skip').addEventListener('click', enter);
 const pin = (q) => 'https://www.pinterest.fr/search/pins/?q=' + encodeURIComponent(q);
 const ggl = (q) => 'https://www.google.com/search?q=' + encodeURIComponent(q);
 const visual = (g, i) => (g.photos && g.photos.length)
-  ? `<img src="${esc(g.photos[0])}" alt="" loading="lazy">`
+  ? `<img src="${esc(g.photos[0])}" alt="" loading="lazy" style="object-position:${esc(g.cadrage || '50% 50%')}">`
   : window.illustration(g.illustration);
 const ballHTML = (g, i) => `<div class="ball v${i % 4}">${visual(g, i)}</div>`;
 let DATA = { cadeaux: [], idees: [] };
@@ -91,7 +91,7 @@ const openSheet = (g, i, from) => {
   lastFocus = from || document.activeElement;
   const photos = g.photos || [];
   $('#sGal').innerHTML = photos.length
-    ? photos.map((p) => `<img src="${esc(p)}" alt="Inspiration : ${esc(g.nom)}">`).join('')
+    ? photos.map((p, k) => `<img src="${esc(p)}" alt="Inspiration : ${esc(g.nom)}"${k ? '' : ` style="object-position:${esc(g.cadrage || '50% 50%')}"`}>`).join('')
     : `<div class="ill v${i % 4}">${window.illustration(g.illustration)}</div>`;
   const old = sheet.querySelector('.gdots'); if (old) old.remove();
   if (photos.length > 1) {
@@ -124,7 +124,7 @@ const Q = [
   { t: 'Quelle ambiance te tente ?', k: 'ambiance', o: [['cocooning', 'Cocooning', 'Doux, chaud, réconfortant'], ['bien-etre', 'Bien-être', 'Prendre soin de soi'], ['pratique', 'Pratique', 'Utile tous les jours'], ['elegant', 'Élégant', 'Joli et raffiné']] },
   { t: 'Tu offres seul·e ou à plusieurs ?', k: 'qui', o: [['seul', 'Seul·e'], ['plusieurs', 'À plusieurs']] }
 ];
-const lutine = document.querySelector('.lutine');
+const lutine = document.querySelector('.nini');
 const bubble = $('#bubble'), answers = $('#answers'), results = $('#results'), dots = [...document.querySelectorAll('#dots i')];
 let step = 0, picks = {};
 const cheer = () => { lutine.classList.remove('happy'); void lutine.getBoundingClientRect(); lutine.classList.add('happy'); };
@@ -155,7 +155,7 @@ const finish = () => {
   cheer();
   results.innerHTML = top.map(({ g, i }, k) => `
     <button class="rcard" type="button" data-i="${i}" style="animation-delay:${k * .12}s">${ballHTML(g, i)}<div><em>Idée n°${k + 1}</em><b>${esc(g.nom)}</b><span>${esc(g.prix)}</span></div></button>`).join('')
-    + (surprise ? `<button class="rcard surprise" type="button" data-s="${DATA.idees.indexOf(surprise)}" style="animation-delay:.36s"><div class="ball v2">${window.illustration(surprise.illustration)}</div><div><em>La surprise de Lili</em><b>${esc(surprise.nom)}</b><span>${esc(surprise.prix)}</span></div></button>` : '');
+    + (surprise ? `<button class="rcard surprise" type="button" data-s="${DATA.idees.indexOf(surprise)}" style="animation-delay:.36s"><div class="ball v2">${window.illustration(surprise.illustration)}</div><div><em>La surprise de Nini</em><b>${esc(surprise.nom)}</b><span>${esc(surprise.prix)}</span></div></button>` : '');
   answers.innerHTML = '<button type="button" class="ans main" id="again">Rejouer</button>';
 };
 answers.addEventListener('click', (e) => {
