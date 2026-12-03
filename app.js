@@ -11,8 +11,8 @@ root.classList.add('locked');
 mute.classList.add('gone');
 {
   let g = '';
-  for (let x = -10; x < 410; x += 18 + rnd() * 14) { const y = 596 + rnd() * 22, k = .55 + rnd() * .5; g += `<g transform="translate(${x.toFixed(0)} ${y.toFixed(0)}) scale(${k.toFixed(2)})"><use href="#t"/></g>`; }
-  $('#forest').innerHTML = '<path d="M-20 610Q200 580 410 606V700H-20Z" fill="#eaf1f6"/>' + g;
+  for (let x = -1300; x < 1700; x += 18 + rnd() * 14) { const y = 596 + rnd() * 22, k = .55 + rnd() * .5; g += `<g transform="translate(${x.toFixed(0)} ${y.toFixed(0)}) scale(${k.toFixed(2)})"><use href="#t"/></g>`; }
+  $('#forest').innerHTML = '<path d="M-1300 610Q200 580 1700 606V700H-1300Z" fill="#eaf1f6"/>' + g;
   const h = $('#h1');
   h.innerHTML = h.textContent.split(' ').map((w, i) => `<span style="transition-delay:${(1.8 + i * .16).toFixed(2)}s">${esc(w)}</span>`).join(' ');
   requestAnimationFrame(() => requestAnimationFrame(() => { zoom.classList.remove('pre'); zoom.classList.add('lit'); intro.classList.add('shown'); }));
@@ -23,6 +23,12 @@ mute.classList.add('gone');
   });
 }
 
+/* écran large (ordinateur) : on montre toute la vallée au lieu de zoomer */
+{
+  const sc = document.querySelector('#intro .scene');
+  const fit = () => { const wide = innerWidth / innerHeight > .62; sc.setAttribute('preserveAspectRatio', wide ? 'xMidYMax meet' : 'xMidYMax slice'); sc.style.overflow = wide ? 'visible' : ''; };
+  fit(); addEventListener('resize', fit);
+}
 /* neige : une fonction pour les deux toiles, en pause quand on ne la voit pas */
 const snow = (cv, n) => {
   const ctx = cv.getContext('2d'); let W = 0, H = 0, on = true, vis = true; const fl = [];
